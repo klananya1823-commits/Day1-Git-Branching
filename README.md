@@ -1,6 +1,6 @@
 # Day1-Git-Branching
 
-<<<<<<< HEAD
+
 ## Project Description
 A simple Python greeting program demonstrating Git branching workflows.
 
